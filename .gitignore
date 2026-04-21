@@ -1,0 +1,35 @@
+*.py[cod]
+__pycache__/
+*.so
+.Python
+env/
+bin/
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+.env
+.venv
+venv/
+ENV/
+
+# Django stuff:
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Media/Static
+/static/
+/media/
+
+# IDEs
+.vscode/
+.idea/
